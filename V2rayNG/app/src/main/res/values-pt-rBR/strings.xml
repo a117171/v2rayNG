@@ -162,6 +162,10 @@
     <string name="menu_item_add_file">Adicionar arquivos</string>
     <string name="menu_item_add_url">Adicionar URL</string>
     <string name="menu_item_scan_qrcode">Escanear QR code</string>
+    <string name="action_start_scan">Iniciar leitura</string>
+    <string name="action_stop_scan">Parar leitura</string>
+    <string name="action_torch">Lanterna</string>
+    <string name="action_select_image">Selecionar imagem</string>
     <string name="title_url" translatable="false">URL</string>
     <string name="menu_item_download_file">Baixar arquivos</string>
     <string name="title_user_asset_add_url">Adicionar URL do recurso</string>
@@ -190,6 +194,7 @@
     <string name="title_core_settings">Configurações do núcleo</string>
     <string name="title_vpn_settings">Configurações de VPN</string>
     <string name="title_pref_per_app_proxy">Proxy por app</string>
+    <string name="action_info">Informações</string>
     <string name="summary_pref_per_app_proxy">Geral: os apps marcados usam o proxy e os desmarcados conectam-se diretamente;\nModo de exceção: os apps marcados conectam-se diretamente e os desmarcados usam o proxy.\nA opção de selecionar automaticamente os apps que devem usar o proxy está no menu.</string>
     <string name="title_pref_is_booted">Conectar após iniciar o dispositivo</string>
     <string name="summary_pref_is_booted">Conecta automaticamente ao servidor selecionado após o dispositivo iniciar. O Android pode restringir inícios em segundo plano.</string>
@@ -343,6 +348,7 @@
     <string name="title_logcat" translatable="false">Logcat</string>
     <string name="logcat_copy">Copiar</string>
     <string name="logcat_clear">Limpar</string>
+    <string name="logcat_update">Atualizar</string>
     <string name="logcat_share">Compartilhar log</string>
     <string name="title_service_restart">Reiniciar serviço</string>
     <string name="title_del_all_config">Excluir configurações</string>
